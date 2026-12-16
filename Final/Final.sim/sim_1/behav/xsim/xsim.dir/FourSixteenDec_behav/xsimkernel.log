@@ -1,0 +1,4 @@
+Running: xsim.dir/FourSixteenDec_behav/xsimk -simmode gui -wdb FourSixteenDec_behav.wdb -simrunnum 0 -socket 49589
+Design successfully loaded
+Design Loading Memory Usage: 392924 KB (Peak: 393044 KB)
+Design Loading CPU Usage: 1060 ms

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2.1 (64-bit)
+# SW Build 5266912 on Sun Dec 15 09:03:31 MST 2024
+# IP Build 5264866 on Sun Dec 15 16:27:47 MST 2024
+# SharedData Build 5264680 on Wed Dec 11 12:48:36 MST 2024
+# Start of session at: Tue Dec 15 18:47:46 2026
+# Process ID         : 2807817
+# Current directory  : /home/a02488494/Desktop/final/Final/Final.runs/impl_1
+# Command line       : vivado -log Top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source Top.tcl -notrace
+# Log file           : /home/a02488494/Desktop/final/Final/Final.runs/impl_1/Top.vdi
+# Journal file       : /home/a02488494/Desktop/final/Final/Final.runs/impl_1/vivado.jou
+# Running On         : el103-04.ece.usu.edu
+# Platform           : AlmaLinux
+# Operating System   : AlmaLinux 9.6 (Sage Margay)
+# Processor Detail   : Intel(R) Core(TM) i7-8700 CPU @ 3.20GHz
+# CPU Frequency      : 4299.836 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 16339 MB
+# Swap memory        : 8371 MB
+# Total Virtual      : 24711 MB
+# Available Virtual  : 11176 MB
+#-----------------------------------------------------------
+source Top.tcl -notrace
